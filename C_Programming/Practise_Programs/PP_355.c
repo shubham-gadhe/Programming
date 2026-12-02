@@ -1,6 +1,6 @@
 //////////////////////////////////////////////////////////////////
 //
-//  File Name         : PP_356
+//  File Name         : PP_355
 //
 //  Description       : Program to copy the contents of a source
 //                      file into a destination file using
@@ -117,7 +117,7 @@ int main()
     scanf("%[^'\n']s", FnameSrc);
 
     printf("Enter the Destination File name : \n");
-    scanf(" %[^'\n']s", FnameDest);
+    scanf("%[^'\n']s", FnameDest);
 
     FileCopy(FnameSrc, FnameDest);
 
