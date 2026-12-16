@@ -5,7 +5,7 @@
 //  Description       : Program to find the maximum of two numbers.
 //
 //  Author            : Shubham Somanath Gadhe
-//  Date              : 16/12/2026
+//  Date              : 26/06/2026
 //
 //  Time Complexity   : O(1) - Performs a single comparison.
 //
