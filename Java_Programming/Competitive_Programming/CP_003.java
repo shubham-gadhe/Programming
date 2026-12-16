@@ -1,15 +1,17 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Find_Maximum_Of_Two_Numbers
+//  File Name         : CP_003
 //
-//  Description  : This program accepts two numbers and
-//                 displays the greater number.
+//  Description       : Program to find the maximum of two numbers.
 //
-//  Example:
-//      Input  : 20, 15
-//      Output : Greater Number is : 20
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 16/12/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Performs a single comparison.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -21,7 +23,7 @@ class Logic
         }
         else
         {
-            System.out.print("Greater Number is : "  + a);
+            System.out.print("Greater Number is : " + a);
         }
     }
 }
@@ -35,3 +37,17 @@ class CP_003
         lobj.findMax(20, 15);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Numbers = 20, 15
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Greater Number is : 20
+//
+////////////////////////////////////////////////////////////////////
