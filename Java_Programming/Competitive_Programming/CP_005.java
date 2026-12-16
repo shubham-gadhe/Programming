@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Display_Multiplication_Table
+//  File Name         : CP_005
 //
-//  Description  : This program accepts a number and
-//                 displays its multiplication table
-//                 from 1 to 10.
+//  Description       : Program to display the multiplication table
+//                      of a given number from 1 to 10.
 //
-//  Example:
-//      Input  : 5
-//      Output : 5 10 15 20 25 30 35 40 45 50
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Executes the loop 10 times.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -34,3 +36,26 @@ class CP_005
         lobj.printTable(5);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 5
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  5
+//  10
+//  15
+//  20
+//  25
+//  30
+//  35
+//  40
+//  45
+//  50
+//
+////////////////////////////////////////////////////////////////////
