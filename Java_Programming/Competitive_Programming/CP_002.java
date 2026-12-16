@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Palindrome_Number
+//  File Name         : CP_002
 //
-//  Description  : This program accepts a number and checks
-//                 whether the given number is a palindrome
-//                 or not.
+//  Description       : Program to check whether a given number
+//                      is a Palindrome or not.
 //
-//  Example:
-//      Input  : 121
-//      Output : Given number is Palindrome.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Iterates through each digit of the number.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -19,17 +21,17 @@ class Logic
         int iNo = 0, iDigit = 0;
         int iRev = 0;
 
-        iNo = iNum;    
+        iNo = iNum;
 
         while(iNo > 0)
         {
             iDigit = iNo % 10;
-            
+
             iRev = (iRev * 10) + iDigit;
 
             iNo = iNo / 10;
-        }        
-        
+        }
+
         if(iRev == iNum)
         {
             System.out.print("Given number is Palindrome.");
@@ -50,3 +52,17 @@ class CP_002
         lobj.checkPalindrome(121);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 121
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Given number is Palindrome.
+//
+////////////////////////////////////////////////////////////////////
