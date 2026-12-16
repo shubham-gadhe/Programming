@@ -1,15 +1,17 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Find_Minimum_Of_Three_Numbers
+//  File Name         : CP_004
 //
-//  Description  : This program accepts three numbers and
-//                 displays the smallest number.
+//  Description       : Program to find the minimum of three numbers.
 //
-//  Example:
-//      Input  : 3, 7, 2
-//      Output : Smallest Number is : 2
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Performs a maximum of three comparisons.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -36,6 +38,20 @@ class CP_004
     {
         Logic lobj = new Logic();
 
-        lobj.findMin(3,7,2);
+        lobj.findMin(3, 7, 2);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Numbers = 3, 7, 2
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Smallest Number is : 2
+//
+////////////////////////////////////////////////////////////////////
