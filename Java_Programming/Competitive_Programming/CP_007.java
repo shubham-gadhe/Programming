@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Display_Even_Numbers
+//  File Name         : CP_007
 //
-//  Description  : This program accepts a number and
-//                 displays all even numbers from
-//                 1 up to that number.
+//  Description       : Program to display all even numbers from
+//                      1 up to a given number.
 //
-//  Example:
-//      Input  : 10
-//      Output : 2 4 6 8 10
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Iterates from 1 to N.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -25,7 +27,7 @@ class Logic
                 System.out.println(iCnt);
             }
         }
-    }   
+    }
 }
 
 class CP_007
@@ -37,3 +39,26 @@ class CP_007
         lobj.printEvenNumbers(20);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 20
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  2
+//  4
+//  6
+//  8
+//  10
+//  12
+//  14
+//  16
+//  18
+//  20
+//
+////////////////////////////////////////////////////////////////////
