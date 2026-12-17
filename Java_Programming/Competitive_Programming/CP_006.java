@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Prime_Number
+//  File Name         : CP_006
 //
-//  Description  : This program accepts a number and checks
-//                 whether the given number is a prime
-//                 number or not.
+//  Description       : Program to check whether a given number
+//                      is a Prime Number or not.
 //
-//  Example:
-//      Input  : 11
-//      Output : Number is Prime Number.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Checks divisibility up to N / 2.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -25,9 +27,10 @@ class Logic
                 System.out.print("Number is Not Prime.");
                 return;
             }
-        } 
-        System.out.print("Number is Prime Number.");  
-    }   
+        }
+
+        System.out.print("Number is Prime Number.");
+    }
 }
 
 class CP_006
@@ -39,3 +42,17 @@ class CP_006
         lobj.checkPrime(11);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 11
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Number is Prime Number.
+//
+////////////////////////////////////////////////////////////////////
