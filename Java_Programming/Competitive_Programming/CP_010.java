@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Number_Sign
+//  File Name         : CP_010
 //
-//  Description  : This program accepts a number and
-//                 checks whether the given number is
-//                 positive, negative, or zero.
+//  Description       : Program to check whether a given number
+//                      is positive, negative, or zero.
 //
-//  Example:
-//      Input  : -8
-//      Output : Number is Negative Number.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Performs a maximum of two comparisons.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -27,7 +29,7 @@ class Logic
         else
         {
             System.out.println("Number is Zero.");
-        }    
+        }
     }
 }
 
@@ -40,3 +42,17 @@ class CP_010
         lobj.checkSign(-8);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = -8
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Number is Negative Number.
+//
+////////////////////////////////////////////////////////////////////
