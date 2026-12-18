@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Display_Grade_Based_On_Marks
+//  File Name         : CP_012
 //
-//  Description  : This program accepts marks from the user
-//                 and displays the corresponding grade
-//                 based on the given marks.
+//  Description       : Program to display the grade based on
+//                      the marks obtained by the student.
 //
-//  Example:
-//      Input  : 82
-//      Output : B
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Performs a constant number of comparisons.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -27,7 +29,7 @@ class Logic
         else if(iMarks >= 51 && iMarks <= 60)
         {
             System.out.println("C");
-        } 
+        }
         else
         {
             System.out.println("D");
@@ -44,3 +46,17 @@ class CP_012
         lobj.displayGrade(82);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Marks = 82
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  B
+//
+////////////////////////////////////////////////////////////////////
