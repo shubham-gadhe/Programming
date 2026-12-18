@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Sum_Of_Even_Numbers
+//  File Name         : CP_016
 //
-//  Description  : This program accepts a number and
-//                 calculates the sum of all even
-//                 numbers from 1 up to that number.
+//  Description       : Program to calculate the sum of all even
+//                      numbers from 1 up to a given number.
 //
-//  Example:
-//      Input  : 10
-//      Output : Sum of all Even Numbers is : 30
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Iterates from 1 to N.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -25,6 +27,7 @@ class Logic
                 iSum = iSum + iCnt;
             }
         }
+
         System.out.println("Sum of all Even Numbers is : " + iSum);
     }
 }
@@ -38,3 +41,17 @@ class CP_016
         lobj.SumEvenNumbers(10);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 10
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Sum of all Even Numbers is : 30
+//
+////////////////////////////////////////////////////////////////////
