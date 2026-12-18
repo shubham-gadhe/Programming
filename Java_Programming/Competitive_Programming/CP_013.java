@@ -1,19 +1,19 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Divisibility_By_5_And_11
+//  File Name         : CP_013
 //
-//  Description  : This program accepts a number and
-//                 checks whether the given number is
-//                 divisible by both 5 and 11.
+//  Description       : Program to check whether a given number
+//                      is divisible by both 5 and 11.
 //
-//  Example:
-//      Input  : 55
-//      Output : Number is Divisible.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//      Input  : 50
-//      Output : Number is not Divisible.
+//  Time Complexity   : O(1) - Performs two modulus operations
+//                      and one logical comparison.
 //
-//////////////////////////////////////////////////////////////////
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -39,3 +39,17 @@ class CP_013
         lobj.checkDivisible(55);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 55
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Number is Divisible.
+//
+////////////////////////////////////////////////////////////////////
