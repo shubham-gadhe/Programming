@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Leap_Year
+//  File Name         : CP_011
 //
-//  Description  : This program accepts a year and
-//                 checks whether the given year is
-//                 a leap year or not.
+//  Description       : Program to check whether a given year
+//                      is a Leap Year or not.
 //
-//  Example:
-//      Input  : 2024
-//      Output : Leap Year.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(1) - Performs a constant number of operations.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -36,3 +38,17 @@ class CP_011
         lobj.checkLeapYear(2024);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Year = 2024
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Leap Year.
+//
+////////////////////////////////////////////////////////////////////
