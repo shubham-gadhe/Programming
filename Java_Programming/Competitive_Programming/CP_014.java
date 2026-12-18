@@ -1,20 +1,19 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Display_Digits_Using_Recursion
+//  File Name         : CP_014
 //
-//  Description  : This program accepts a number and
-//                 displays each digit of the number
-//                 using recursion.
+//  Description       : Program to display each digit of a given
+//                      number using recursion.
 //
-//  Example:
-//      Input  : 9876
-//      Output :
-//          9
-//          8
-//          7
-//          6
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Processes each digit once.
+//
+//  Space Complexity  : O(n) - Uses recursive function call stack
+//                      for each digit.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -24,6 +23,7 @@ class Logic
         {
             return;
         }
+
         printDigits(iNum / 10);
 
         System.out.println(iNum % 10);
@@ -39,3 +39,20 @@ class CP_014
         lobj.printDigits(9876);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 9876
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  9
+//  8
+//  7
+//  6
+//
+////////////////////////////////////////////////////////////////////
