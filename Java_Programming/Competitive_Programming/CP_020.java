@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Find_Smallest_Digit
+//  File Name         : CP_020
 //
-//  Description  : This program accepts a number and
-//                 finds the smallest digit present
-//                 in the given number.
+//  Description       : Program to find the smallest digit present
+//                      in a given number.
 //
-//  Example:
-//      Input  : 45872
-//      Output : Smallest Digit is : 2
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Iterates through each digit of the number.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -19,22 +21,24 @@ class Logic
         int iDigit = 0, iComp = 0;
         int iNo = iNum;
 
-        while(iNo > 0)  
+        while(iNo > 0)
         {
-            iDigit = iNo % 10; 
+            iDigit = iNo % 10;
 
             if(iComp == 0)
             {
                 iComp = iDigit;
             }
 
-            if(iComp > iDigit)  
+            if(iComp > iDigit)
             {
-                iComp = iDigit;  
+                iComp = iDigit;
             }
-            iNo = iNo / 10;  
+
+            iNo = iNo / 10;
         }
-        System.out.println("Largest Digit is : " + iComp);
+
+        System.out.println("Smallest Digit is : " + iComp);
     }
 }
 
@@ -47,3 +51,17 @@ class CP_020
         lobj.findSmallestDigit(45872);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 45872
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Smallest Digit is : 2
+//
+////////////////////////////////////////////////////////////////////
