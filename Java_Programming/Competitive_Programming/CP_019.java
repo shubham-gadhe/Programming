@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Find_Largest_Digit
+//  File Name         : CP_019
 //
-//  Description  : This program accepts a number and
-//                 finds the largest digit present
-//                 in the given number.
+//  Description       : Program to find the largest digit present
+//                      in a given number.
 //
-//  Example:
-//      Input  : 83429
-//      Output : Largest Digit is : 9
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Iterates through each digit of the number.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -19,16 +21,18 @@ class Logic
         int iDigit = 0, iComp = 0;
         int iNo = iNum;
 
-        while(iNo > 0)  
+        while(iNo > 0)
         {
-            iDigit = iNo % 10; 
+            iDigit = iNo % 10;
 
-            if(iComp < iDigit)  
+            if(iComp < iDigit)
             {
-                iComp = iDigit;  
+                iComp = iDigit;
             }
-            iNo = iNo / 10;  
+
+            iNo = iNo / 10;
         }
+
         System.out.println("Largest Digit is : " + iComp);
     }
 }
@@ -42,3 +46,17 @@ class CP_019
         lobj.findLargestDigit(83429);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 83429
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Largest Digit is : 9
+//
+////////////////////////////////////////////////////////////////////
