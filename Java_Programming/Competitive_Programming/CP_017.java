@@ -1,20 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Display_Digits_In_Reverse_Order
+//  File Name         : CP_017
 //
-//  Description  : This program accepts a number and
-//                 displays its digits in reverse
-//                 order.
+//  Description       : Program to display the digits of a given
+//                      number in reverse order.
 //
-//  Example:
-//      Input  : 1234
-//      Output :
-//          4
-//          3
-//          2
-//          1
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Processes each digit of the number once.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -40,3 +38,18 @@ class CP_017
         lobj.printReverse(10);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 10
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  0
+//  1
+//
+////////////////////////////////////////////////////////////////////
