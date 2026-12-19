@@ -1,16 +1,18 @@
-//////////////////////////////////////////////////////////////////
+////////////////////////////////////////////////////////////////////
 //
-//  File Name    : Check_Perfect_Number
+//  File Name         : CP_018
 //
-//  Description  : This program accepts a number and
-//                 checks whether the given number is
-//                 a perfect number or not.
+//  Description       : Program to check whether a given number
+//                      is a Perfect Number or not.
 //
-//  Example:
-//      Input  : 6
-//      Output : Perfect Number.
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/06/2026
 //
-//////////////////////////////////////////////////////////////////
+//  Time Complexity   : O(n) - Checks all possible divisors up to N / 2.
+//
+//  Space Complexity  : O(1) - Uses a constant amount of extra space.
+//
+////////////////////////////////////////////////////////////////////
 
 class Logic
 {
@@ -25,6 +27,7 @@ class Logic
                 iSum = iSum + iCnt;
             }
         }
+
         if(iSum == iNum)
         {
             System.out.println("Perfect Number.");
@@ -45,3 +48,17 @@ class CP_018
         lobj.checkPerfect(6);
     }
 }
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  Number = 6
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Perfect Number.
+//
+////////////////////////////////////////////////////////////////////
