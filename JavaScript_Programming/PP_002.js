@@ -1,0 +1,48 @@
+////////////////////////////////////////////////////////////////////
+//
+//  File Name         : PP_002
+//
+//  Description       : JavaScript program to perform addition of two numbers.
+//
+//  Author            : Shubham Somanath Gadhe
+//  Date              : 26/12/2026
+//
+//  Time Complexity   : O(1)
+//  Space Complexity  : O(1)
+//
+////////////////////////////////////////////////////////////////////
+
+function Addition(no1, no2)
+{
+    Ans = 0;
+
+    Ans = no1 + no2;
+
+    return Ans;
+}
+
+function Main()
+{
+    iRet = 0;
+
+    iRet = Addition(10,11)
+
+    console.log("Addition is : ", iRet)
+}
+
+Main()
+
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Input:
+//
+//  10
+//  11
+//
+////////////////////////////////////////////////////////////////////
+//
+//  Sample Output:
+//
+//  Addition is : 21
+//
+////////////////////////////////////////////////////////////////////
